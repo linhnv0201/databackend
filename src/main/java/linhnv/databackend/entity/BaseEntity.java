@@ -48,5 +48,6 @@ public abstract class BaseEntity implements Serializable {
 
     private String testColumn;
 
+    private String conflict;
 }
 
