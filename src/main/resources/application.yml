@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521:XE
+    username: system
+    password: 123ab
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
